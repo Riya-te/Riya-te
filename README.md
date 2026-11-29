@@ -1,261 +1,145 @@
-<h1 align="center">
-Hi 👋, I'm Riya Kumari
-</h1>
+# <h1 align="center">👋 Hi, I'm Riya Kumari</h1>
 
-<h3 align="center">
-🚀 AWS | DevOps | Cloud Engineer | B.Tech CSE Student | IBM National Hacathon Winner 2026
-</h3>
+<h3 align="center">AWS Cloud | DevOps | DevSecOps Engineer</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&pause=1000&center=true&vCenter=true&width=700&lines=AWS+Cloud+Engineer;DevOps+Enthusiast;Docker+%7C+Kubernetes+%7C+Jenkins;Terraform+%7C+GitHub+Actions;Always+Learning+New+Technologies" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=AWS+Cloud+%26+DevOps+Enthusiast;Building+Cloud+Automation+Projects;Docker+%7C+Kubernetes+%7C+Jenkins;Terraform+%7C+CI%2FCD+%7C+DevSecOps" alt="Typing SVG"/>
 </p>
 
 ---
 
-# 💫 About Me
+## 💫 About Me
 
-🎓 B.Tech CSE Student
-
-☁️ Passionate about Cloud Computing & DevOps
-
-🚀 Building Production-Level AWS Projects
-
-💻 Interested in Automation, Kubernetes & CI/CD
-
-🌱 Currently learning Advanced Kubernetes & Cloud Architecture
-
-🎯 Looking for DevOps / Cloud Engineer Internship & Full-Time Opportunities
+- 🎓 B.Tech Computer Science and Engineering — 2027 Batch
+- ☁️ Passionate about AWS Cloud, DevOps, and DevSecOps
+- 🚀 Building cloud automation and CI/CD projects
+- 🏆 IBM National Hackathon Winner 2026
+- 🌱 Currently learning Kubernetes, Terraform, and Cloud Architecture
+- 🎯 Open to Cloud Engineer and DevOps Engineer opportunities
 
 ---
 
-# 🌐 Connect With Me
-
-<p align="left">
-
-<a href="https://www.linkedin.com/in/riya-kumari-79a709302">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://github.com/Riya-te">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://leetcode.com/u/Riya_kumari10/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-</p>
-
-📧 **Email:** **riyakumari1011.2006@gmail.com**
-
----
-
-# 🚀 Tech Stack
-
-## Cloud
+## 🌐 Connect With Me
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform"/>
-
+  <a href="https://www.linkedin.com/in/riya-kumari-79a709302"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/Riya-te"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://leetcode.com/u/Riya_kumari10/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+  <a href="https://portfolio.riyaa.xyz"><img src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 </p>
 
-## DevOps
+📧 **Email:** riyakumari1011.2006@gmail.com
+
+---
+
+## 🛠️ Technical Skills
+
+**☁️ Cloud & Infrastructure**
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=jenkins,github,git,bash"/>
-
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform" alt="Cloud and Infrastructure"/>
 </p>
 
-## Backend
+**⚙️ DevOps & CI/CD**
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=python,nodejs,express"/>
-
+  <img src="https://skillicons.dev/icons?i=jenkins,github,git,bash" alt="DevOps Tools"/>
 </p>
 
-## Database
+**💻 Programming & Backend**
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
-
+  <img src="https://skillicons.dev/icons?i=python,nodejs,express" alt="Programming Skills"/>
 </p>
 
-## Frontend
+**🗄️ Database & Frontend**
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=react,html,css,javascript"/>
-
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,react,html,css,javascript" alt="Database and Frontend"/>
 </p>
 
----
-
-# 🏆 Featured Projects
-
-## ☁️ AWS Cost Optimization System
-
-✔ AWS Lambda
-
-✔ Amazon SNS
-
-✔ EventBridge Scheduler
-
-✔ Jenkins CI
-
-✔ Docker
-
-✔ SonarQube
-
-✔ Trivy
-
-✔ GitHub Webhooks
-
-✔ Python + Boto3
+**Additional Tools:** Boto3, SonarQube, Trivy, Helm, ArgoCD, Prometheus, Grafana, Streamlit.
 
 ---
 
-## 🚀 Wanderlust GitOps Platform
+## 🚀 Featured Projects
 
-Production-grade GitOps platform deployed on AWS EKS using
+### ☁️ 1. Intelligent AWS Cost Optimizer with Automated DevSecOps CI/CD Pipeline
 
-- Jenkins
-- Docker
-- Kubernetes
-- Helm
-- ArgoCD
-- Prometheus
-- Grafana
-- SonarQube
-- Trivy
+An AWS-based monitoring and cost optimization system that identifies potentially unused or underutilized resources, generates recommendations, and sends automated reports.
 
----
+**Technologies:** Python, Boto3, AWS Lambda, EventBridge, SNS, CloudWatch, Streamlit, Jenkins, Docker, SonarQube, Trivy.
 
-## 🍿 Netflix DevSecOps
+- Monitors EC2, EBS, S3, RDS, snapshots, and Elastic IPs.
+- Generates cost optimization recommendations and reports.
+- Uses EventBridge to schedule Lambda executions and SNS for email notifications.
+- Automates testing, code analysis, security scanning, and Lambda deployment through Jenkins.
 
-Production-ready Netflix Clone
+🔗 [GitHub Repository](https://github.com/Riya-te/Intelligent-aws-cost-optimizer)
 
-✔ Jenkins
+### 🚀 2. Wanderlust — DevSecOps & GitOps Platform
 
-✔ SonarQube
+A cloud-native application deployment project using Kubernetes and GitOps practices.
 
-✔ Trivy
+**Technologies:** AWS EKS, Docker, Jenkins, Kubernetes, Helm, ArgoCD, SonarQube, Trivy, Prometheus, Grafana.
 
-✔ Docker
+- Automated CI/CD pipeline using Jenkins.
+- Container security scanning using Trivy.
+- GitOps deployment using ArgoCD and Helm.
+- Monitoring using Prometheus and Grafana.
 
-✔ Kubernetes
+🔗 [GitHub Repository](https://github.com/Riya-te/Wanderlust-Mega-Project-k8s)
 
-✔ Monitoring
+### 📚 3. AWS Book Management Platform
 
----
+A three-tier cloud application demonstrating AWS infrastructure and application deployment.
 
-## 📚 AWS Book Management Platform
+**Technologies:** React, Node.js, MySQL, Amazon RDS, AWS, Docker.
 
-✔ React
-
-✔ Node
-
-✔ MySQL RDS
-
-✔ CodePipeline
-
-✔ CodeBuild
-
-✔ AWS Deployment
+🔗 [GitHub Repository](https://github.com/Riya-te/aws-devops-book-management-platform)
 
 ---
 
-## 📦 Product Catalog DevOps Platform
+## 🏆 Achievements
 
-✔ Kubernetes
-
-✔ Docker
-
-✔ Terraform
-
-✔ Jenkins
-
-✔ ArgoCD
-
-✔ Monitoring
+- 🥇 IBM National Hackathon Winner 2026
+- 💻 Executive Member — SBU Coding Club
+- 🥉 3rd Runner-up — Code & Clone
+- 🏅 2nd Runner-up — Report Writing Competition
 
 ---
 
-## 🎓 SkillPulse
-
-Full Stack Learning Platform
-
-✔ React
-
-✔ Node.js
-
-✔ MongoDB
-
-✔ Docker
-
-✔ Jenkins
-
-✔ CI/CD
-
----
-
-# 📊 GitHub Analytics
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Riya-te&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Riya-te&layout=compact&theme=tokyonight"/>
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Riya-te&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Riya-te&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
 ---
 
-# 📈 Contribution Graph
+<h2 align="center">🧩 LeetCode Statistics</h2>
 
 <p align="center">
+  <a href="https://leetcode.com/u/Riya_kumari10/">
+    <img src="https://leetcard.jacoblin.cool/Riya_kumari10?theme=dark&font=Nunito&ext=contest" alt="LeetCode Statistics"/>
+  </a>
+</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Riya-te&theme=tokyo-night"/>
-
+<p align="center">
+  <a href="https://leetcode.com/u/Riya_kumari10/">View LeetCode Profile →</a>
 </p>
 
 ---
 
-# 🏅 LeetCode
+<h2 align="center">👀 Profile Views</h2>
 
 <p align="center">
-
-<img src="https://leetcard.jacoblin.cool/Riya_kumari10?theme=dark&font=Nunito&ext=heatmap"/>
-
+  <img src="https://komarev.com/ghpvc/?username=Riya-te&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
 </p>
 
 ---
 
-# 📈 Profile Views
+<h3 align="center">💡 "Automate everything. Learn continuously. Build with purpose."</h3>
 
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Riya-te&label=Profile%20Views&color=blueviolet&style=for-the-badge"/>
-
-</p>
-
----
-
-# 💡 Quote
-
-<p align="center">
-
-> **"Automate everything. Learn continuously. Build for production."**
-
-</p>
-
----
-
-<p align="center">
-
-⭐ If you like my work, don't forget to star my repositories!
-
-</p>
+<p align="center">⭐ Thanks for visiting my profile!</p>
