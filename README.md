@@ -14,7 +14,7 @@
 - ☁️ Passionate about AWS Cloud, DevOps, and DevSecOps
 - 🚀 Building cloud automation and CI/CD projects
 - 🏆 IBM National Hackathon Winner 2026
-- 🌱 Currently learning Kubernetes, Terraform, and Cloud Architecture
+- 🌱 Currently learning Kubernetes, Terraform, and Cloud Architectures
 - 🎯 Open to Cloud Engineer and DevOps Engineer opportunities
 
 ---
