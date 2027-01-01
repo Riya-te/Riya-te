@@ -1,9 +1,9 @@
 # <h1 align="center">👋 Hi, I'm Riya Kumari </h1>
 
-<h3 align="center">AWS Cloud | DevOps | DevSecOps Engineer</h3>
+<h3 align="center">Software Engineer | AWS Cloud | DevOps | DevSecOps</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=AWS+Cloud+%26+DevOps+Enthusiast;Building+Cloud+Automation+Projects;Docker+%7C+Kubernetes+%7C+Jenkins;Terraform+%7C+CI%2FCD+%7C+DevSecOps" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Engineer+%26+Full+Stack+Developer;AWS+Cloud+%26+DevOps+Enthusiast;Building+Cloud+Automation+Projects;Docker+%7C+Kubernetes+%7C+Jenkins;Terraform+%7C+CI%2FCD+%7C+DevSecOps" alt="Typing SVG"/>
 </p>
 
 ---
@@ -11,11 +11,11 @@
 ## 💫 About Me
 
 - 🎓 B.Tech Computer Science and Engineering — 2027 Batch
-- ☁️ Passionate about AWS Cloud, DevOps, and DevSecOps
+- ☁️ Passionate about software engineering, full-stack development, AWS Cloud, and DevOps
 - 🚀 Building full-stack applications, cloud automation and CI/CD projects
 - 🏆 IBM National Hackathon Winner 2026
-- 🌱 Currently learning Kubernetes, Terraform, and Cloud Architectures
-- 🎯 Open to Cloud Engineer and DevOps Engineer opportunities
+- 🌱 Solving DSA problems and learning Kubernetes, Terraform, and Cloud Architectures
+- 🎯 Open to Software Engineer, SDE-1, Full Stack Developer, Cloud and DevOps opportunities
 
 ---
 
