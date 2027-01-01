@@ -12,7 +12,7 @@
 
 - 🎓 B.Tech Computer Science and Engineering — 2027 Batch
 - ☁️ Passionate about AWS Cloud, DevOps, and DevSecOps
-- 🚀 Building cloud automation and CI/CD projects
+- 🚀 Building full-stack applications, cloud automation and CI/CD projects
 - 🏆 IBM National Hackathon Winner 2026
 - 🌱 Currently learning Kubernetes, Terraform, and Cloud Architectures
 - 🎯 Open to Cloud Engineer and DevOps Engineer opportunities
@@ -49,13 +49,13 @@
 **💻 Programming & Backend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,nodejs,express" alt="Programming Skills"/>
+  <img src="https://skillicons.dev/icons?i=python,nodejs,express,fastapi" alt="Programming Skills"/>
 </p>
 
 **🗄️ Database & Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,react,html,css,javascript" alt="Database and Frontend"/>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,react,tailwind,html,css,javascript" alt="Database and Frontend"/>
 </p>
 
 **Additional Tools:** Boto3, SonarQube, Trivy, Helm, ArgoCD, Prometheus, Grafana, Streamlit.
@@ -64,7 +64,33 @@
 
 ## 🚀 Featured Projects
 
-### ☁️ 1. Intelligent AWS Cost Optimizer with Automated DevSecOps CI/CD Pipeline
+### 🧠 1. TalentIQ — AI-Powered Recruitment & Candidate Intelligence Platform
+
+A recruitment platform that connects candidate applications, resume parsing and hiring workflows.
+
+**Technologies:** React, Node.js, Express.js, MongoDB, Python, FastAPI, scikit-learn.
+
+- Role-based dashboards for candidates, recruiters and admins.
+- Parses PDF/DOCX resumes and extracts skills.
+- Ranks candidates against jobs using TF-IDF similarity and skill coverage.
+- Manages applications, shortlisting, assessments and interview scheduling.
+
+🔗 [GitHub Repository](https://github.com/Riya-te/TalentIQ) · [Live Demo](https://talent-iq-one-dun.vercel.app/)
+
+### 🏪 2. Kumar Center — Business Website & Inventory Management
+
+A responsive business website with an admin panel for managing the product catalogue.
+
+**Technologies:** React, Tailwind CSS, Node.js, Express.js, MongoDB.
+
+- Product catalogue with stock availability.
+- Admin dashboard for products, categories, brands, gallery and enquiries.
+- WhatsApp-based customer enquiries.
+- Protected admin access with session cookies, CSRF protection and rate limiting.
+
+🔗 [GitHub Repository](https://github.com/Riya-te/Kumar-center) · [Live Demo](https://kumar-center.vercel.app/)
+
+### ☁️ 3. Intelligent AWS Cost Optimizer with Automated DevSecOps CI/CD Pipeline
 
 An AWS-based monitoring and cost optimization system that identifies potentially unused or underutilized resources, generates recommendations, and sends automated reports.
 
@@ -77,7 +103,7 @@ An AWS-based monitoring and cost optimization system that identifies potentially
 
 🔗 [GitHub Repository](https://github.com/Riya-te/Intelligent-aws-cost-optimizer)
 
-### 🚀 2. Wanderlust — DevSecOps & GitOps Platform
+### 🚀 4. Wanderlust — DevSecOps & GitOps Platform
 
 A cloud-native application deployment project using Kubernetes and GitOps practices.
 
@@ -89,14 +115,6 @@ A cloud-native application deployment project using Kubernetes and GitOps practi
 - Monitoring using Prometheus and Grafana.
 
 🔗 [GitHub Repository](https://github.com/Riya-te/Wanderlust-Mega-Project-k8s)
-
-### 📚 3. AWS Book Management Platform
-
-A three-tier cloud application demonstrating AWS infrastructure and application deployment.
-
-**Technologies:** React, Node.js, MySQL, Amazon RDS, AWS, Docker.
-
-🔗 [GitHub Repository](https://github.com/Riya-te/aws-devops-book-management-platform)
 
 ---
 
@@ -112,8 +130,8 @@ A three-tier cloud application demonstrating AWS infrastructure and application 
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Riya-te&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Riya-te&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Riya-te&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Riya-te&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
 ---
